@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allenatore Creatività</title>
+<meta name="description" content="Sfida creativa: unisci due concetti a caso e inventa un'idea.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Allenatore Creatività</h1>
+  <p class="subtitle">Sfida per Matthias Dantone · Istituto Tecnico Buonarroti di Trento</p>
+</header>
+
+<main>
+  <section class="card concepts-card" aria-label="Coppia di concetti">
+    <div class="concept" id="conceptA">—</div>
+    <div class="connector" aria-hidden="true">+</div>
+    <div class="concept" id="conceptB">—</div>
+  </section>
+
+  <section class="card timer-card" aria-label="Timer">
+    <div class="timer" id="timer" aria-live="polite">02:00</div>
+    <div class="timer-controls">
+      <button id="startBtn" type="button">Avvia</button>
+      <button id="pauseBtn" type="button">Pausa</button>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+    <div class="duration-row">
+      <label for="duration">Durata:</label>
+      <select id="duration">
+        <option value="60">1 minuto</option>
+        <option value="120" selected>2 minuti</option>
+        <option value="180">3 minuti</option>
+        <option value="300">5 minuti</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="actions">
+    <button id="newPairBtn" type="button" class="primary">Nuova coppia di concetti</button>
+  </section>
+
+  <section class="card idea-card" aria-label="La tua idea">
+    <textarea id="ideaInput" rows="4" placeholder="Scrivi qui la tua idea, uso o prodotto che unisce i due concetti..."></textarea>
+    <button id="saveBtn" type="button" class="primary">Salva idea</button>
+  </section>
+
+  <section class="archive" aria-label="Archivio delle idee salvate">
+    <h2>Archivio delle idee salvate</h2>
+    <div id="archiveList" class="archive-list"></div>
+    <button id="clearBtn" type="button" class="danger">Svuota archivio</button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Allenati a collegare idee diverse. Ogni grande invenzione nasce da un collegamento inatteso.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
